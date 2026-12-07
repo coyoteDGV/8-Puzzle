@@ -56,5 +56,3 @@ A* utiliza `priority_queue`, `unordered_map<int,int>`, `vector<Nodo>` y `array<i
 ## Estado de verificación
 
 El algoritmo se compiló y probó con g++ real bajo C++14. La lógica de ambos modos se probó con una simulación de entradas y funciones gráficas; la compilación y ejecución con Raylib real deben comprobarse en Windows. Consulte `docs/PRUEBAS.md`.
-
-Versión 1.0: dos niveles obligatorios. No incluye nivel extremo, música ni reproducción automática. El reporte final académico, los datos de los integrantes, las referencias investigadas por el equipo y su bitácora real quedan pendientes.

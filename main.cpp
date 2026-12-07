@@ -38,7 +38,7 @@ int main() {
         ClearBackground(Color{18,26,38,255});
         if (pantalla == MENU) {
             Juego::titulo("8-PUZZLE",75,68);
-            Juego::titulo("Desliza, piensa y resuelve",151,24);
+            Juego::titulo("Diego Garcia Vazquez | Diego Ruiz Gonzalez",151,24);
             Juego::dibujarBoton({300,200,360,62},"Modo manual");
             Juego::dibujarBoton({300,282,360,62},"Modo inteligente");
             Juego::dibujarBoton({300,390,360,48},"Clasificacion");

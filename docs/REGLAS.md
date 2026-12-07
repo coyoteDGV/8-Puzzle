@@ -1,7 +1,5 @@
 # Alcance y reglas de la versión 1.0
 
-Borrador de reglas para revisión del equipo y aprobación del profesor. No implica que ya hayan sido autorizadas.
-
 | Regla | Normal | Difícil |
 |---|---|---|
 | Tablero | 3 × 3 | 3 × 3 |
